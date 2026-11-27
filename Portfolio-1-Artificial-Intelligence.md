@@ -16,11 +16,10 @@ https://youtu.be/VW0wxie8uLc?si=dEWtjRq9cN-qEIm2
 
 I selected this video because I wanted to learn how organisations can build trust in artificial intelligence. From this video, I understood that technological advancement alone is not enough to gain public trust. I believe organisations should take responsibility for the accuracy, safety and transparency of their AI systems. This helped me understand the importance of ethical AI governance.
 
-The speakers also emphasise transparency, regulation, human oversight and AI education as essential factors in establishing public confidence (Department of Industry, Science and Resources 2025).
 
 ### Justification and Reflection
 
-I selected this video because I wanted to learn how organisations can build trust in artificial intelligence. From this video, I understood that public trust depends on ... I believe organisations should take responsibility for ... This relates to AI ethics and governance because ...
+I selected this video because I wanted to learn how organisations can build trust in artificial intelligence. From this video, I understood that technological advancement alone is not enough to gain public trust. I believe organisations should take responsibility for the accuracy, safety and transparency of their AI systems. This helped me understand the importance of ethical AI governance.
 
 ## Artefact 2: Artificial intelligence in cybersecurity
 
