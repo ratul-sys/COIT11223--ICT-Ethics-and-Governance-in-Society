@@ -63,7 +63,7 @@ I chose this article because I am interested in cars and wanted to understand ho
 
 The Week 2 workshop focused on artificial intelligence and its ethical and social impacts. The topics included the reliability of AI-generated information, the accuracy of AI detection tools, self-driving cars and the use of AI in cybersecurity. The workshop explored the advantages and disadvantages of AI and the importance of human judgement, ethical responsibility and responsible decision-making.
 
-### Justification and personal reflection
+### Justification and reflection
 I chose this workshop because it helped me understand the benefits and risks of artificial intelligence in real-life situations. Personally, I believe AI-generated information should be verified by humans, and AI detection tools should not be the only evidence of academic misconduct. As a cybersecurity student, I learned the importance of using AI responsibly while maintaining privacy, security and human control.
 
 ## References
