@@ -5,14 +5,18 @@
 
 ## Artefact 1: Building Trust in Artificial Intelligence
 
+### ScreenShot
+
+<img width="1335" height="866" alt="Screenshot 2026-11-27 094750" src="https://github.com/user-attachments/assets/b23ca146-b2e8-485b-8a52-46ee873eb6de" />
+
+## Link
+https://youtu.be/VW0wxie8uLc?si=dEWtjRq9cN-qEIm2
+
 ### Summary
 
 I selected this video because I wanted to learn how organisations can build trust in artificial intelligence. From this video, I understood that technological advancement alone is not enough to gain public trust. I believe organisations should take responsibility for the accuracy, safety and transparency of their AI systems. This helped me understand the importance of ethical AI governance.
 
 The speakers also emphasise transparency, regulation, human oversight and AI education as essential factors in establishing public confidence (Department of Industry, Science and Resources 2025).
-
-## Link
-https://youtu.be/VW0wxie8uLc?si=dEWtjRq9cN-qEIm2
 
 ### Justification and Reflection
 
@@ -23,6 +27,10 @@ I selected this video because I wanted to learn how organisations can build trus
 **Source:**
 
 https://www.cyber.gov.au/publication/opportunities-for-ai-in-cyber-defence
+
+### ScreenShot
+<img width="926" height="497" alt="image" src="https://github.com/user-attachments/assets/17a65007-93c0-452b-b40c-9fc0c563d2c6" />
+
 
 ### Summary
 
@@ -38,6 +46,10 @@ I chose this artefact because I am interested in cybersecurity and wanted to und
 **Source:** 
 
 https://www.racv.com.au/royalauto/transport/cars/do-self-driving-cars-improve-road-safety.html?utm_source
+
+### ScreenShot
+<img width="1200" height="675" alt="image" src="https://github.com/user-attachments/assets/49c39113-6b4f-41af-8fcf-4b564e35c84c" />
+
 
 ### Summary
 
