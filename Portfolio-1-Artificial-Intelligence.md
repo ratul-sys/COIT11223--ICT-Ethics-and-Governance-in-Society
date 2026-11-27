@@ -3,86 +3,67 @@
 
 **Unit:** COIT11223 – ICT Ethics and Governance in Society
 
-## Workshop Codes
-
-- Code 1: [Pending]
-- Code 2: [Pending]
-
-## Artefact 1: Understanding Artificial Intelligence
-
-**Source:** Learn Bright (2024)
-
-[What Is AI? | Learn all about artificial intelligence](https://www.youtube.com/watch?v=JcXKbUIebrU)
+## Artefact 1: Building Trust in Artificial Intelligence
 
 ### Summary
 
-AI is useful, but you only partially trust it.
-AI-generated information can contain errors.
-Human verification is necessary before relying on AI.
+I selected this video because I wanted to learn how organisations can build trust in artificial intelligence. From this video, I understood that technological advancement alone is not enough to gain public trust. I believe organisations should take responsibility for the accuracy, safety and transparency of their AI systems. This helped me understand the importance of ethical AI governance.
+
+The speakers also emphasise transparency, regulation, human oversight and AI education as essential factors in establishing public confidence (Department of Industry, Science and Resources 2025).
+
+## Link
+https://youtu.be/VW0wxie8uLc?si=dEWtjRq9cN-qEIm2
 
 ### Justification and Reflection
 
-[Explain why you partially trust AI, why human verification is important and how this relates to the Week 2 workshop.]
+I selected this video because I wanted to learn how organisations can build trust in artificial intelligence. From this video, I understood that public trust depends on ... I believe organisations should take responsibility for ... This relates to AI ethics and governance because ...
 
----
+## Artefact 2: Artificial intelligence in cybersecurity
 
-## Artefact 2: AI Detection and Academic Integrity
+**Source:**
 
-**Source:** ABC News (2025)
-
-[University wrongly accuses students of using artificial intelligence to cheat](https://www.abc.net.au/news/2025-10-09/artificial-intelligence-cheating-australian-catholic-university/105863524)
+https://www.cyber.gov.au/publication/opportunities-for-ai-in-cyber-defence
 
 ### Summary
 
-[Explain the Australian Catholic University case and inaccurate AI detection.]
+This publication by the Australian Signals Directorate (ASD) explains how artificial intelligence can improve cybersecurity by detecting threats, identifying vulnerabilities, prioritising risks and responding to cyberattacks more efficiently. However, cybercriminals can also exploit AI to conduct increasingly sophisticated attacks. The publication emphasises the importance of human oversight, strong governance and responsible AI implementation (Australian Signals Directorate 2026).
 
 ### Justification and Reflection
 
-[Discuss fairness, additional evidence, human judgement and the consequences of false accusations.]
+I chose this artefact because I am interested in cybersecurity and wanted to understand how AI is used in this field. I learned that AI can help cybersecurity professionals detect threats, but cybercriminals can also use it to conduct cyberattacks. As a future cybersecurity professional, I believe AI should be used responsibly to protect sensitive information and improve digital security.
 
----
 
 ## Artefact 3: Autonomous Vehicles and Road Safety
 
-**Source:** Insurance Institute for Highway Safety (2026)
+**Source:** 
 
-[Waymo’s driverless cars crash less often than people](https://www.iihs.org/news/detail/waymos-driverless-cars-crash-less-often-than-people)
-
-### Summary
-
-[Discuss autonomous vehicles and the research finding of 68% lower crash rates in the studied locations.]
-
-### Justification and Reflection
-
-[Explain your preference for human control while acknowledging the safety benefits demonstrated by the research. Discuss accountability and safety testing.]
-
----
-
-## Artefact 4: Artificial Intelligence and Cybersecurity
-
-**Source:** Australian Signals Directorate (2025)
-
-[AI data security](https://www.cyber.gov.au/publication/ai-data-security)
+https://www.racv.com.au/royalauto/transport/cars/do-self-driving-cars-improve-road-safety.html?utm_source
 
 ### Summary
 
-[Explain AI data security, data poisoning, privacy risks and security controls.]
+This article by RACV discusses how self-driving cars could improve road safety by reducing accidents caused by human error, fatigue and distraction. However, automated vehicles still face challenges such as poor weather conditions, limited visibility and unexpected road situations. The article also highlights the importance of human supervision, appropriate driver training and updated road safety regulations (RACV 2026).
 
 ### Justification and Reflection
 
-[Discuss your concerns about privacy, hackers misusing AI and manipulated training data. Connect these concerns to your future responsibilities as an ICT professional.]
+I chose this article because I am interested in cars and wanted to understand how AI can improve road safety. Although self-driving cars have many advantages, I personally prefer human control because technology can sometimes fail in unexpected situations. This article helped me understand the ethical importance of human responsibility, public safety and the reliable use of AI in transportation.
+## Artefact 4: Week 2 Workshop – Artificial Intelligence
 
----
+### Summary of the workshop
+
+The Week 2 workshop focused on artificial intelligence and its ethical and social impacts. The topics included the reliability of AI-generated information, the accuracy of AI detection tools, self-driving cars and the use of AI in cybersecurity. The workshop explored the advantages and disadvantages of AI and the importance of human judgement, ethical responsibility and responsible decision-making.
+
+### Justification and personal reflection
+I chose this workshop because it helped me understand the benefits and risks of artificial intelligence in real-life situations. Personally, I believe AI-generated information should be verified by humans, and AI detection tools should not be the only evidence of academic misconduct. As a cybersecurity student, I learned the importance of using AI responsibly while maintaining privacy, security and human control.
 
 ## References
 
-Australian Signals Directorate 2025, *AI data security*, 23 May, viewed 27 November 2026, https://www.cyber.gov.au/publication/ai-data-security.
+Department of Industry, Science and Resources 2025, Building trust in AI, YouTube video, 13 August, viewed 27 November 2026, https://youtu.be/VW0wxie8uLc?si=z8C62v90W3DrKV-3 .
 
-ABC News 2025, *University wrongly accuses students of using artificial intelligence to cheat*, 9 October, viewed 27 November 2026, https://www.abc.net.au/news/2025-10-09/artificial-intelligence-cheating-australian-catholic-university/105863524.
+Australian Signals Directorate 2026, Opportunities for AI in cyber defence, viewed 27 November 2026, https://www.cyber.gov.au/publication/opportunities-for-ai-in-cyber-defence?utm_source .
 
-Insurance Institute for Highway Safety 2026, *Waymo’s driverless cars crash less often than people*, 23 July, viewed 27 November 2026, https://www.iihs.org/news/detail/waymos-driverless-cars-crash-less-often-than-people.
+Australian Signals Directorate 2026, Opportunities for AI in cyber defence, viewed 27 November 2026, https://www.racv.com.au/royalauto/transport/cars/do-self-driving-cars-improve-road-safety.html?utm_source
 
-Learn Bright 2024, *What Is AI? | Learn all about artificial intelligence*, YouTube, 5 December, viewed 27 November 2026, https://www.youtube.com/watch?v=JcXKbUIebrU.
+CQUniversity 2026, COIT11223 ICT Ethics and Governance in Society: Week 2 workshop – Artificial Intelligence, workshop recording, CQUniversity.
 
 ## AI Usage Declaration
 
