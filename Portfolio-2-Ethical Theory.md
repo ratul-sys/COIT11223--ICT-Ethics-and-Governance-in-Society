@@ -5,9 +5,7 @@ A collection of artefacts that demonstrate what I have learnt about ethical theo
 
 ## Artefact 1 – Ethical Use of Generative AI in Academic Assessments
 
-## Sourse  
-
-
+[View Artefact](https://www.teqsa.gov.au/guides-resources/protecting-academic-integrity/academic-integrity-toolkit/risks-academic-integrity-ai/principles-criteria-and-standards-assessment-gen-ai-use)
 
 ### Summary
 
@@ -62,7 +60,8 @@ This article discusses the impact of social media age restrictions on children u
 
 ## Artefact 4 – Week 4 Workshop Reflection
 
-![Week 4 Workshop]
+### Proof of Attendance
+<img width="1917" height="1078" alt="Screenshot 2026-12-01 110301" src="https://github.com/user-attachments/assets/bb502ea2-0073-4245-89e6-8def94f941be" />
 
 ### Summary
 
@@ -86,8 +85,6 @@ eSafety Commissioner 2026, *Early insights from eSafety’s comprehensive evalua
 McGrath, D 2026, *Principles for criteria and standards in assessment for gen AI use*, Tertiary Education Quality and Standards Agency, viewed 4 December 2026, <https://www.teqsa.gov.au/guides-resources/protecting-academic-integrity/academic-integrity-toolkit/risks-academic-integrity-ai/principles-criteria-and-standards-assessment-gen-ai-use>.
 
 Prince, M 2025, *Cloudflare outage on November 18, 2025*, Cloudflare, viewed 4 December 2026, <https://blog.cloudflare.com/18-november-2025-outage/>.
-
----
 
 ## AI Usage Declaration
 
